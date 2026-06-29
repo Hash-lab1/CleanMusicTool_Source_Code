@@ -1,0 +1,798 @@
+[09:55:58] Rename mode selected: Artist - Song Title → Song Title Only
+[09:56:02] Rename mode selected: Add prefix
+[09:56:04] Rename mode selected: Keep Artist - Title format
+[09:56:05] Rename mode selected: Clean official audio filename
+[09:56:06] Rename mode selected: Keep Artist - Title format
+[09:57:00] spotDL is installed: C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Scripts\spotdl.EXE
+[09:57:07] Installing / updating spotDL...
+[09:57:10] Requirement already satisfied: spotdl in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (4.5.0)
+[09:57:11] Requirement already satisfied: beautifulsoup4<5,>=4.12.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (4.15.0)
+[09:57:11] Requirement already satisfied: datastar-py>=0.6.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.0.2)
+[09:57:11] Requirement already satisfied: fastapi<0.104,>=0.103.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (0.103.2)
+[09:57:11] Requirement already satisfied: jinja2>=3.1.5 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (3.1.6)
+[09:57:11] Requirement already satisfied: mutagen<2,>=1.47.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.48.1)
+[09:57:11] Requirement already satisfied: platformdirs<5,>=4.3.6 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (4.10.0)
+[09:57:11] Requirement already satisfied: pydantic<3,>=2.9.2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (2.13.4)
+[09:57:11] Requirement already satisfied: pykakasi<3,>=2.3.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (2.3.0)
+[09:57:11] Requirement already satisfied: python-multipart>=0.0.20 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (0.0.32)
+[09:57:11] Requirement already satisfied: python-slugify<9,>=8.0.4 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from python-slugify[unidecode]<9,>=8.0.4->spotdl) (8.0.4)
+[09:57:11] Requirement already satisfied: rapidfuzz<4,>=3.10.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (3.14.5)
+[09:57:11] Requirement already satisfied: requests<3,>=2.32.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (2.34.2)
+[09:57:11] Requirement already satisfied: rich<14,>=13.9.4 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (13.9.4)
+[09:57:11] Requirement already satisfied: soundcloud-v2<2,>=1.6.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.7.0)
+[09:57:11] Requirement already satisfied: spotipy<3,>=2.26.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (2.26.0)
+[09:57:11] Requirement already satisfied: spotipyfree<2,>=1.3.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.9.13)
+[09:57:11] Requirement already satisfied: syncedlyrics<2,>=1.0.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.0.1)
+[09:57:11] Requirement already satisfied: uvicorn<0.24,>=0.23.2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (0.23.2)
+[09:57:11] Requirement already satisfied: websockets~=14.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (14.2)
+[09:57:11] Requirement already satisfied: yt-dlp<2027,>=2026.03.17 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from yt-dlp[default]<2027,>=2026.03.17->spotdl) (2026.3.17)
+[09:57:11] Requirement already satisfied: ytmusicapi<2,>=1.12.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.12.1)
+[09:57:11] Requirement already satisfied: soupsieve>=1.6.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from beautifulsoup4<5,>=4.12.3->spotdl) (2.8.4)
+[09:57:11] Requirement already satisfied: typing-extensions>=4.0.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from beautifulsoup4<5,>=4.12.3->spotdl) (4.15.0)
+[09:57:11] Requirement already satisfied: anyio<4.0.0,>=3.7.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from fastapi<0.104,>=0.103.0->spotdl) (3.7.1)
+[09:57:11] Requirement already satisfied: starlette<0.28.0,>=0.27.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from fastapi<0.104,>=0.103.0->spotdl) (0.27.0)
+[09:57:11] Requirement already satisfied: idna>=2.8 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from anyio<4.0.0,>=3.7.1->fastapi<0.104,>=0.103.0->spotdl) (3.18)
+[09:57:11] Requirement already satisfied: sniffio>=1.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from anyio<4.0.0,>=3.7.1->fastapi<0.104,>=0.103.0->spotdl) (1.3.1)
+[09:57:11] Requirement already satisfied: annotated-types>=0.6.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pydantic<3,>=2.9.2->spotdl) (0.7.0)
+[09:57:11] Requirement already satisfied: pydantic-core==2.46.4 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pydantic<3,>=2.9.2->spotdl) (2.46.4)
+[09:57:11] Requirement already satisfied: typing-inspection>=0.4.2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pydantic<3,>=2.9.2->spotdl) (0.4.2)
+[09:57:11] Requirement already satisfied: jaconv in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pykakasi<3,>=2.3.0->spotdl) (0.5.0)
+[09:57:11] Requirement already satisfied: deprecated in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pykakasi<3,>=2.3.0->spotdl) (1.3.1)
+[09:57:11] Requirement already satisfied: text-unidecode>=1.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from python-slugify<9,>=8.0.4->python-slugify[unidecode]<9,>=8.0.4->spotdl) (1.3)
+[09:57:11] Requirement already satisfied: Unidecode>=1.1.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from python-slugify[unidecode]<9,>=8.0.4->spotdl) (1.4.0)
+[09:57:11] Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from requests<3,>=2.32.3->spotdl) (3.4.7)
+[09:57:11] Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from requests<3,>=2.32.3->spotdl) (2.7.0)
+[09:57:11] Requirement already satisfied: certifi>=2023.5.7 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from requests<3,>=2.32.3->spotdl) (2026.6.17)
+[09:57:11] Requirement already satisfied: markdown-it-py>=2.2.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from rich<14,>=13.9.4->spotdl) (4.2.0)
+[09:57:11] Requirement already satisfied: pygments<3.0.0,>=2.13.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from rich<14,>=13.9.4->spotdl) (2.20.0)
+[09:57:11] Requirement already satisfied: dacite>=1.8.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from soundcloud-v2<2,>=1.6.0->spotdl) (1.9.2)
+[09:57:11] Requirement already satisfied: python-dateutil>=2.8.2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from soundcloud-v2<2,>=1.6.0->spotdl) (2.9.0.post0)
+[09:57:11] Requirement already satisfied: curl_cffi<0.16,>=0.10 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from soundcloud-v2<2,>=1.6.0->spotdl) (0.15.0)
+[09:57:11] Requirement already satisfied: cffi>=2.0.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from curl_cffi<0.16,>=0.10->soundcloud-v2<2,>=1.6.0->spotdl) (2.0.0)
+[09:57:11] Requirement already satisfied: redis>=3.5.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotipy<3,>=2.26.0->spotdl) (8.0.1)
+[09:57:11] Requirement already satisfied: spotapi<2.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotipyfree<2,>=1.3.1->spotdl) (1.2.8)
+[09:57:11] Requirement already satisfied: pymongo in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotipyfree<2,>=1.3.1->spotdl) (4.17.0)
+[09:57:11] Requirement already satisfied: colorama in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (0.4.6)
+[09:57:11] Requirement already satisfied: Pillow in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (12.2.0)
+[09:57:11] Requirement already satisfied: readerwriterlock in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (1.0.9)
+[09:57:11] Requirement already satisfied: validators in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (0.35.0)
+[09:57:11] Requirement already satisfied: pyotp in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (2.10.0)
+[09:57:11] Requirement already satisfied: click>=7.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from uvicorn<0.24,>=0.23.2->spotdl) (8.4.2)
+[09:57:11] Requirement already satisfied: h11>=0.8 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from uvicorn<0.24,>=0.23.2->spotdl) (0.16.0)
+[09:57:11] Requirement already satisfied: brotli in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from yt-dlp[default]<2027,>=2026.03.17->spotdl) (1.2.0)
+[09:57:11] Requirement already satisfied: pycryptodomex in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from yt-dlp[default]<2027,>=2026.03.17->spotdl) (3.23.0)
+[09:57:11] Requirement already satisfied: yt-dlp-ejs==0.8.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from yt-dlp[default]<2027,>=2026.03.17->spotdl) (0.8.0)
+[09:57:11] Requirement already satisfied: pycparser in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from cffi>=2.0.0->curl_cffi<0.16,>=0.10->soundcloud-v2<2,>=1.6.0->spotdl) (3.0)
+[09:57:11] Requirement already satisfied: MarkupSafe>=2.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from jinja2>=3.1.5->spotdl) (3.0.3)
+[09:57:11] Requirement already satisfied: mdurl~=0.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from markdown-it-py>=2.2.0->rich<14,>=13.9.4->spotdl) (0.1.2)
+[09:57:11] Requirement already satisfied: six>=1.5 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from python-dateutil>=2.8.2->soundcloud-v2<2,>=1.6.0->spotdl) (1.17.0)
+[09:57:11] Requirement already satisfied: wrapt<3,>=1.10 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from deprecated->pykakasi<3,>=2.3.0->spotdl) (2.2.2)
+[09:57:11] Requirement already satisfied: dnspython<3.0.0,>=2.6.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pymongo->spotipyfree<2,>=1.3.1->spotdl) (2.8.0)
+[09:57:11] spotDL install/update finished with code: 0
+[09:57:11] FFmpeg is available: C:\Users\Administrator\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+[09:57:14] FFmpeg is available: C:\Users\Administrator\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+[09:57:53] Output folder selected: C:/Users/Administrator/Music/English Todays Top Hits
+[09:57:57] Running: spotdl "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M?si=gU8bZS6PRemNFQVPQDC5lw" --output "C:/Users/Administrator/Music/English Todays Top Hits" --format mp3
+[09:58:18] Processing query:
+[09:58:18] https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M?si=gU8bZS6PRemNFQVPQDC
+[09:58:18] 5lw
+[09:58:26] Found 50 songs in Today’s Top Hits (Playlist)
+[09:59:59] Downloaded "Olivia Dean - Man I Need":
+[09:59:59] https://music.youtube.com/watch?v=fsGjRf-N71I
+[09:59:59] Downloaded "Olivia Rodrigo - stupid song":
+[09:59:59] https://music.youtube.com/watch?v=P7VgXIZSN_w
+[09:59:59] Downloaded "Ariana Grande - hate that i made you love me":
+[09:59:59] https://music.youtube.com/watch?v=7CUz7Ec7cWc
+[10:00:04] Downloaded "Taylor Swift - I Knew It, I Knew You - From "Toy Story 5"":
+[10:00:04] https://music.youtube.com/watch?v=SzJXikN_4wA
+[10:00:29] AudioProviderError: YT-DLP download error -
+[10:00:29] https://music.youtube.com/watch?v=BI9HQCzpDgQ
+[10:00:40] Downloaded "Ella Langley - Choosin' Texas":
+[10:00:40] https://music.youtube.com/watch?v=3s1sZbW7Rt8
+[10:00:40] Downloaded "Drake - Janice STFU": https://music.youtube.com/watch?v=x30_IHP1x3s
+[10:00:41] Downloaded "Tame Impala - Dracula - JENNIE Remix":
+[10:00:41] https://music.youtube.com/watch?v=6KjVYeQ9SRw
+[10:01:04] Downloaded "Temper City - Self Aware":
+[10:01:04] https://music.youtube.com/watch?v=R-hYM3BqTbA
+[10:01:12] Downloaded "Dominic Fike - Babydoll":
+[10:01:12] https://music.youtube.com/watch?v=UnuEzP1rDLY
+[10:01:15] Downloaded "Bruno Mars - Risk It All":
+[10:01:15] https://music.youtube.com/watch?v=t6kQRKLnVc8
+[10:01:37] AudioProviderError: YT-DLP download error -
+[10:01:37] https://music.youtube.com/watch?v=s5oSscNIyIs
+[10:01:49] Downloaded "Bad Bunny - DtMF": https://music.youtube.com/watch?v=TiebZllW8As
+[10:02:12] Downloaded "sombr - My Body Isn't Ready":
+[10:02:12] https://music.youtube.com/watch?v=eXw2R_CTlU8
+[10:02:15] Downloaded "Olivia Rodrigo - drop dead":
+[10:02:15] https://www.youtube.com/watch?v=t_OyQhiqXgA
+[10:02:23] Downloaded "Dave - Raindance (feat. Tems)":
+[10:02:23] https://music.youtube.com/watch?v=1qmrq6I_jHI
+[10:02:30] Downloaded "PinkPantheress - Stateside + Zara Larsson":
+[10:02:30] https://www.youtube.com/watch?v=lIxQe1R5hs0
+[10:02:43] Downloaded "Olivia Dean - So Easy (To Fall In Love)":
+[10:02:43] https://music.youtube.com/watch?v=7f_mlKlOLMo
+[10:02:45] Downloaded "Djo - End of Beginning":
+[10:02:45] https://music.youtube.com/watch?v=Kf5pXDhx5Vc
+[10:03:01] Downloaded "Harry Styles - American Girls":
+[10:03:01] https://music.youtube.com/watch?v=fl6hOstGluY
+[10:03:15] Downloaded "Bella Kay - iloveitiloveitiloveit":
+[10:03:15] https://music.youtube.com/watch?v=OqTpNnSnwxQ
+[10:03:36] AudioProviderError: YT-DLP download error -
+[10:03:36] https://www.youtube.com/watch?v=rK5TyISxZ_M
+[10:03:44] Downloaded "Sam Fender - Rein Me In (with Olivia Dean)":
+[10:03:44] https://music.youtube.com/watch?v=NO3JTAsB4NI
+[10:03:48] Downloaded "Zara Larsson - Midnight Sun":
+[10:03:48] https://music.youtube.com/watch?v=sGgMHiRiklo
+[10:04:08] Downloaded "Shakira - Dai Dai": https://music.youtube.com/watch?v=lFQdcPTTzSg
+[10:04:17] Downloaded "Taylor Swift - The Fate of Ophelia":
+[10:04:17] https://music.youtube.com/watch?v=7nVctvQVz0U
+[10:04:20] Downloaded "Gracie Abrams - Look at My Life":
+[10:04:20] https://music.youtube.com/watch?v=GqQIhi86k7M
+[10:04:31] Downloaded "Olivia Rodrigo - the cure":
+[10:04:31] https://www.youtube.com/watch?v=LJTZXZWxEAY
+[10:04:42] Downloaded "STELLA LEFTY - Boston":
+[10:04:42] https://music.youtube.com/watch?v=C2elY5Tctqg
+[10:04:51] Downloaded "SIENNA SPIRO - Die On This Hill":
+[10:04:51] https://music.youtube.com/watch?v=dXncjYrvuNY
+[10:05:19] Downloaded "Charli xcx - Wink Wink":
+[10:05:19] https://music.youtube.com/watch?v=RzJ2nAwg2uc
+[10:05:35] Downloaded "Slayyyter - DANCE...":
+[10:05:35] https://music.youtube.com/watch?v=yauDRYS_bnk
+[10:05:37] Downloaded "Bruno Mars - I Just Might":
+[10:05:37] https://www.youtube.com/watch?v=mrV8kK5t0V8
+[10:05:53] Downloaded "LE SSERAFIM - ICONIC BY MISTAKE":
+[10:05:53] https://music.youtube.com/watch?v=LVcbpFaGc_o
+[10:06:08] Downloaded "F3miii - NOBLE": https://music.youtube.com/watch?v=4rDMvIZ4nWE
+[10:06:15] Downloaded "Noah Kahan - Orbiter":
+[10:06:15] https://music.youtube.com/watch?v=of6KPs4PTN0
+[10:06:24] Downloaded "ANOTR - Talk To You (ft. 54 Ultra)":
+[10:06:24] https://www.youtube.com/watch?v=ajUMhpotf8k
+[10:06:28] Downloaded "Ravyn Lenae - Love Me Not":
+[10:06:28] https://music.youtube.com/watch?v=HfpR4tAmI7E
+[10:06:40] Downloaded "Benson Boone - The Time Of My Life":
+[10:06:40] https://music.youtube.com/watch?v=n1o0mKbpivc
+[10:06:48] Downloaded "sombr - Homewrecker": https://music.youtube.com/watch?v=E9onENVBmKY
+[10:06:56] Downloaded "Ella Langley - Be Her":
+[10:06:56] https://music.youtube.com/watch?v=A0ttKAXj1xU
+[10:07:12] Downloaded "Dexter and The Moonrocks - Freakin’ Out":
+[10:07:12] https://music.youtube.com/watch?v=7Exi4_Za-Qc
+[10:07:21] Downloaded "Sabrina Carpenter - Manchild":
+[10:07:21] https://music.youtube.com/watch?v=DntZ3-yCaFs
+[10:07:28] Downloaded "Dominic Fike - White Keys":
+[10:07:28] https://music.youtube.com/watch?v=BqaUS8slDPY
+[10:07:44] Downloaded "BTS - SWIM": https://music.youtube.com/watch?v=qZTVU04UOO4
+[10:07:54] Downloaded "Don Toliver - E85": https://music.youtube.com/watch?v=VrLwRDOVQ6U
+[10:08:01] Downloaded "Disco Lines - No Broke Boys":
+[10:08:01] https://music.youtube.com/watch?v=l6Fx2nyU52w
+[10:08:16] Downloaded "CORTIS - REDRED": https://music.youtube.com/watch?v=5sOgJQ3N03Q
+[10:08:25] Downloaded "HUNTR/X - Golden": https://www.youtube.com/watch?v=DQQHIq4AhTE
+[10:08:27] Downloaded "Omar Courtz - KOKO": https://music.youtube.com/watch?v=az3_6jmrcHY
+[10:12:13] Input folder selected: C:/Users/Administrator/Music/English Todays Top Hits
+[10:12:24] Rename mode selected: Clean official audio filename
+[10:12:32] Rename mode selected: Split filename by custom separator
+[10:13:58] Input folder selected: C:/Users/Administrator/Music/English Todays Top Hits/Test
+[10:14:04] Output folder selected: C:/Users/Administrator/Music/English Todays Top Hits/Test
+[10:14:09] Rename mode selected: Split filename by custom separator
+[10:14:36] Output folder selected: C:/Users/Administrator/Music/English Todays Top Hits/Test/New folder
+[10:14:46] Rename preview generated: 2 item(s).
+[10:15:02] Copied: ANOTR, + 54 Ultra - Talk To You (ft. 54 Ultra).mp3 -> Talk To You (ft. 54 Ultra).mp3
+[10:15:02] Copied: ANOTR, 54 Ultra - Talk To You- (ft. 54 Ultra).mp3 -> Talk To You- (ft. 54 Ultra).mp3
+[10:15:05] Rename process completed: 2 file(s).
+[10:15:53] Metadata preview generated: 2 change(s).
+[10:15:57] Metadata preview generated: 2 change(s).
+[10:15:59] Metadata preview generated: 2 change(s).
+[10:16:00] Metadata preview generated: 2 change(s).
+[10:16:00] Metadata preview generated: 2 change(s).
+[10:16:00] Metadata preview generated: 2 change(s).
+[10:16:00] Metadata preview generated: 2 change(s).
+[10:16:01] Metadata preview generated: 2 change(s).
+[10:16:01] Metadata preview generated: 2 change(s).
+[10:16:02] Metadata preview generated: 2 change(s).
+[10:16:02] Metadata preview generated: 2 change(s).
+[10:16:02] Metadata preview generated: 2 change(s).
+[10:16:03] Metadata preview generated: 2 change(s).
+[10:44:46] Output folder selected: C:/Users/Administrator/Music/English Top Country
+[10:44:52] Running: spotdl "httpsopen.spotify.complaylist37i9dQZF1DX1lVhptIYRdasi=YBtzX8wlTj-XEEXZ3p9uvw" --output "C:/Users/Administrator/Music/English Top Country" --format mp3
+[10:45:13] Processing query:
+[10:45:13] httpsopen.spotify.complaylist37i9dQZF1DX1lVhptIYRdasi=YBtzX8wlTj-XEEXZ3p9uvw
+[10:45:18] An error occurred
+[10:45:18] +--------------------- Traceback (most recent call last) ---------------------+
+[10:45:18] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:45:18] | kages\spotdl\console\entry_point.py:160 in entry_point                      |
+[10:45:18] |                                                                             |
+[10:45:18] |   157     try:                                                              |
+[10:45:18] |   158         # Pick the operation to perform                               |
+[10:45:18] |   159         # based on the name and run it!                               |
+[10:45:18] | > 160         OPERATIONS[arguments.operation](                              |
+[10:45:18] |   161             query=arguments.query,                                    |
+[10:45:18] |   162             downloader=downloader,                                    |
+[10:45:18] |   163         )                                                             |
+[10:45:18] |                                                                             |
+[10:45:18] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:45:18] | kages\spotdl\console\download.py:25 in download                             |
+[10:45:18] |                                                                             |
+[10:45:18] |   22     """                                                                |
+[10:45:18] |   23                                                                        |
+[10:45:18] |   24     # Parse the query                                                  |
+[10:45:18] | > 25     songs = get_simple_songs(                                          |
+[10:45:18] |   26         query,                                                         |
+[10:45:18] |   27         use_ytm_data=downloader.settings["ytm_data"],                  |
+[10:45:18] |   28         playlist_numbering=downloader.settings["playlist_numbering"],  |
+[10:45:18] |                                                                             |
+[10:45:18] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:45:18] | kages\spotdl\utils\search.py:264 in get_simple_songs                        |
+[10:45:18] |                                                                             |
+[10:45:18] |   261             )                                                         |
+[10:45:18] |   262             songs.extend(full_lists)                                  |
+[10:45:18] |   263         elif "open.spotify.com" in request and "playlist" in request: |
+[10:45:18] | > 264             lists.append(Playlist.from_url(request, fetch_songs=False |
+[10:45:18] |   265         elif "open.spotify.com" in request and "album" in request:    |
+[10:45:18] |   266             lists.append(Album.from_url(request, fetch_songs=False))  |
+[10:45:18] |   267         elif "open.spotify.com" in request and "artist" in request:   |
+[10:45:18] |                                                                             |
+[10:45:18] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:45:18] | kages\spotdl\types\song.py:315 in from_url                                  |
+[10:45:18] |                                                                             |
+[10:45:18] |   312         - The SongList object.                                        |
+[10:45:18] |   313         """                                                           |
+[10:45:18] |   314                                                                       |
+[10:45:18] | > 315         metadata, songs = cls.get_metadata(url)                       |
+[10:45:18] |   316         urls = [song.url for song in songs]                           |
+[10:45:18] |   317                                                                       |
+[10:45:18] |   318         if fetch_songs:                                               |
+[10:45:18] |                                                                             |
+[10:45:18] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:45:18] | kages\spotdl\types\playlist.py:48 in get_metadata                           |
+[10:45:18] |                                                                             |
+[10:45:18] |    45                                                                       |
+[10:45:18] |    46         spotify_client = SpotifyClient()                              |
+[10:45:19] |    47                                                                       |
+[10:45:19] | >  48         playlist = spotify_client.playlist(url)                       |
+[10:45:19] |    49         if playlist is None:                                          |
+[10:45:19] |    50             raise PlaylistError("Invalid playlist URL.")              |
+[10:45:19] |    51                                                                       |
+[10:45:19] |                                                                             |
+[10:45:19] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:45:19] | kages\SpotipyFree\Spotify.py:268 in playlist                                |
+[10:45:19] |                                                                             |
+[10:45:19] |   265         playlist = spotapi.PublicPlaylist(playlistId).get_playlist_in |
+[10:45:19] |   266             "playlistV2"                                              |
+[10:45:19] |   267         ]                                                             |
+[10:45:19] | > 268         return SpotifyFormatter.formatPlaylist(playlist)              |
+[10:45:19] |   269                                                                       |
+[10:45:19] |   270     async def playlist_items_async(self, playlistId, *args, **kwargs) |
+[10:45:19] |   271         if self.isUrl(playlistId):                                    |
+[10:45:19] |                                                                             |
+[10:45:19] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:45:19] | kages\SpotipyFree\Formatter.py:139 in formatPlaylist                        |
+[10:45:19] |                                                                             |
+[10:45:19] |   136                                                                       |
+[10:45:19] |   137     @staticmethod                                                     |
+[10:45:19] |   138     def formatPlaylist(playlist):                                     |
+[10:45:19] | > 139         playlist["owner"] = playlist["ownerV2"]["data"]               |
+[10:45:19] |   140         playlist.pop("ownerV2", None)                                 |
+[10:45:19] |   141         playlist["owner"]["display_name"] = playlist["owner"]["name"] |
+[10:45:19] |   142         playlist["external_urls"] = {}                                |
+[10:45:19] +-----------------------------------------------------------------------------+
+[10:45:19] KeyError: 'ownerV2'
+[10:45:26] spotDL error: spotDL download failed. Check URL, internet, spotDL, and FFmpeg.
+[10:45:27] spotDL is installed: C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Scripts\spotdl.EXE
+[10:45:29] Installing / updating spotDL...
+[10:45:33] Requirement already satisfied: spotdl in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (4.5.0)
+[10:45:33] Requirement already satisfied: beautifulsoup4<5,>=4.12.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (4.15.0)
+[10:45:33] Requirement already satisfied: datastar-py>=0.6.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.0.2)
+[10:45:33] Requirement already satisfied: fastapi<0.104,>=0.103.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (0.103.2)
+[10:45:33] Requirement already satisfied: jinja2>=3.1.5 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (3.1.6)
+[10:45:33] Requirement already satisfied: mutagen<2,>=1.47.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.48.1)
+[10:45:33] Requirement already satisfied: platformdirs<5,>=4.3.6 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (4.10.0)
+[10:45:33] Requirement already satisfied: pydantic<3,>=2.9.2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (2.13.4)
+[10:45:33] Requirement already satisfied: pykakasi<3,>=2.3.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (2.3.0)
+[10:45:33] Requirement already satisfied: python-multipart>=0.0.20 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (0.0.32)
+[10:45:33] Requirement already satisfied: python-slugify<9,>=8.0.4 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from python-slugify[unidecode]<9,>=8.0.4->spotdl) (8.0.4)
+[10:45:33] Requirement already satisfied: rapidfuzz<4,>=3.10.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (3.14.5)
+[10:45:33] Requirement already satisfied: requests<3,>=2.32.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (2.34.2)
+[10:45:33] Requirement already satisfied: rich<14,>=13.9.4 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (13.9.4)
+[10:45:33] Requirement already satisfied: soundcloud-v2<2,>=1.6.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.7.0)
+[10:45:33] Requirement already satisfied: spotipy<3,>=2.26.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (2.26.0)
+[10:45:33] Requirement already satisfied: spotipyfree<2,>=1.3.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.9.13)
+[10:45:33] Requirement already satisfied: syncedlyrics<2,>=1.0.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.0.1)
+[10:45:34] Requirement already satisfied: uvicorn<0.24,>=0.23.2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (0.23.2)
+[10:45:34] Requirement already satisfied: websockets~=14.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (14.2)
+[10:45:34] Requirement already satisfied: yt-dlp<2027,>=2026.03.17 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from yt-dlp[default]<2027,>=2026.03.17->spotdl) (2026.3.17)
+[10:45:34] Requirement already satisfied: ytmusicapi<2,>=1.12.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotdl) (1.12.1)
+[10:45:34] Requirement already satisfied: soupsieve>=1.6.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from beautifulsoup4<5,>=4.12.3->spotdl) (2.8.4)
+[10:45:34] Requirement already satisfied: typing-extensions>=4.0.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from beautifulsoup4<5,>=4.12.3->spotdl) (4.15.0)
+[10:45:34] Requirement already satisfied: anyio<4.0.0,>=3.7.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from fastapi<0.104,>=0.103.0->spotdl) (3.7.1)
+[10:45:34] Requirement already satisfied: starlette<0.28.0,>=0.27.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from fastapi<0.104,>=0.103.0->spotdl) (0.27.0)
+[10:45:34] Requirement already satisfied: idna>=2.8 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from anyio<4.0.0,>=3.7.1->fastapi<0.104,>=0.103.0->spotdl) (3.18)
+[10:45:34] Requirement already satisfied: sniffio>=1.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from anyio<4.0.0,>=3.7.1->fastapi<0.104,>=0.103.0->spotdl) (1.3.1)
+[10:45:34] Requirement already satisfied: annotated-types>=0.6.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pydantic<3,>=2.9.2->spotdl) (0.7.0)
+[10:45:34] Requirement already satisfied: pydantic-core==2.46.4 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pydantic<3,>=2.9.2->spotdl) (2.46.4)
+[10:45:34] Requirement already satisfied: typing-inspection>=0.4.2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pydantic<3,>=2.9.2->spotdl) (0.4.2)
+[10:45:34] Requirement already satisfied: jaconv in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pykakasi<3,>=2.3.0->spotdl) (0.5.0)
+[10:45:34] Requirement already satisfied: deprecated in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pykakasi<3,>=2.3.0->spotdl) (1.3.1)
+[10:45:34] Requirement already satisfied: text-unidecode>=1.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from python-slugify<9,>=8.0.4->python-slugify[unidecode]<9,>=8.0.4->spotdl) (1.3)
+[10:45:34] Requirement already satisfied: Unidecode>=1.1.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from python-slugify[unidecode]<9,>=8.0.4->spotdl) (1.4.0)
+[10:45:34] Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from requests<3,>=2.32.3->spotdl) (3.4.7)
+[10:45:34] Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from requests<3,>=2.32.3->spotdl) (2.7.0)
+[10:45:34] Requirement already satisfied: certifi>=2023.5.7 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from requests<3,>=2.32.3->spotdl) (2026.6.17)
+[10:45:34] Requirement already satisfied: markdown-it-py>=2.2.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from rich<14,>=13.9.4->spotdl) (4.2.0)
+[10:45:34] Requirement already satisfied: pygments<3.0.0,>=2.13.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from rich<14,>=13.9.4->spotdl) (2.20.0)
+[10:45:34] Requirement already satisfied: dacite>=1.8.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from soundcloud-v2<2,>=1.6.0->spotdl) (1.9.2)
+[10:45:34] Requirement already satisfied: python-dateutil>=2.8.2 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from soundcloud-v2<2,>=1.6.0->spotdl) (2.9.0.post0)
+[10:45:34] Requirement already satisfied: curl_cffi<0.16,>=0.10 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from soundcloud-v2<2,>=1.6.0->spotdl) (0.15.0)
+[10:45:34] Requirement already satisfied: cffi>=2.0.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from curl_cffi<0.16,>=0.10->soundcloud-v2<2,>=1.6.0->spotdl) (2.0.0)
+[10:45:34] Requirement already satisfied: redis>=3.5.3 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotipy<3,>=2.26.0->spotdl) (8.0.1)
+[10:45:34] Requirement already satisfied: spotapi<2.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotipyfree<2,>=1.3.1->spotdl) (1.2.8)
+[10:45:34] Requirement already satisfied: pymongo in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotipyfree<2,>=1.3.1->spotdl) (4.17.0)
+[10:45:34] Requirement already satisfied: colorama in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (0.4.6)
+[10:45:34] Requirement already satisfied: Pillow in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (12.2.0)
+[10:45:34] Requirement already satisfied: readerwriterlock in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (1.0.9)
+[10:45:34] Requirement already satisfied: validators in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (0.35.0)
+[10:45:34] Requirement already satisfied: pyotp in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from spotapi<2.0->spotipyfree<2,>=1.3.1->spotdl) (2.10.0)
+[10:45:34] Requirement already satisfied: click>=7.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from uvicorn<0.24,>=0.23.2->spotdl) (8.4.2)
+[10:45:34] Requirement already satisfied: h11>=0.8 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from uvicorn<0.24,>=0.23.2->spotdl) (0.16.0)
+[10:45:34] Requirement already satisfied: brotli in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from yt-dlp[default]<2027,>=2026.03.17->spotdl) (1.2.0)
+[10:45:34] Requirement already satisfied: pycryptodomex in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from yt-dlp[default]<2027,>=2026.03.17->spotdl) (3.23.0)
+[10:45:34] Requirement already satisfied: yt-dlp-ejs==0.8.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from yt-dlp[default]<2027,>=2026.03.17->spotdl) (0.8.0)
+[10:45:34] Requirement already satisfied: pycparser in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from cffi>=2.0.0->curl_cffi<0.16,>=0.10->soundcloud-v2<2,>=1.6.0->spotdl) (3.0)
+[10:45:34] Requirement already satisfied: MarkupSafe>=2.0 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from jinja2>=3.1.5->spotdl) (3.0.3)
+[10:45:34] Requirement already satisfied: mdurl~=0.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from markdown-it-py>=2.2.0->rich<14,>=13.9.4->spotdl) (0.1.2)
+[10:45:34] Requirement already satisfied: six>=1.5 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from python-dateutil>=2.8.2->soundcloud-v2<2,>=1.6.0->spotdl) (1.17.0)
+[10:45:34] Requirement already satisfied: wrapt<3,>=1.10 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from deprecated->pykakasi<3,>=2.3.0->spotdl) (2.2.2)
+[10:45:34] Requirement already satisfied: dnspython<3.0.0,>=2.6.1 in C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-packages (from pymongo->spotipyfree<2,>=1.3.1->spotdl) (2.8.0)
+[10:45:34] spotDL install/update finished with code: 0
+[10:45:38] FFmpeg is available: C:\Users\Administrator\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+[10:45:40] Running: spotdl "httpsopen.spotify.complaylist37i9dQZF1DX1lVhptIYRdasi=YBtzX8wlTj-XEEXZ3p9uvw" --output "C:/Users/Administrator/Music/English Top Country" --format mp3
+[10:46:01] Processing query:
+[10:46:01] httpsopen.spotify.complaylist37i9dQZF1DX1lVhptIYRdasi=YBtzX8wlTj-XEEXZ3p9uvw
+[10:46:06] An error occurred
+[10:46:06] +--------------------- Traceback (most recent call last) ---------------------+
+[10:46:06] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:46:06] | kages\spotdl\console\entry_point.py:160 in entry_point                      |
+[10:46:06] |                                                                             |
+[10:46:06] |   157     try:                                                              |
+[10:46:06] |   158         # Pick the operation to perform                               |
+[10:46:06] |   159         # based on the name and run it!                               |
+[10:46:06] | > 160         OPERATIONS[arguments.operation](                              |
+[10:46:06] |   161             query=arguments.query,                                    |
+[10:46:06] |   162             downloader=downloader,                                    |
+[10:46:06] |   163         )                                                             |
+[10:46:06] |                                                                             |
+[10:46:06] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:46:06] | kages\spotdl\console\download.py:25 in download                             |
+[10:46:06] |                                                                             |
+[10:46:06] |   22     """                                                                |
+[10:46:06] |   23                                                                        |
+[10:46:06] |   24     # Parse the query                                                  |
+[10:46:06] | > 25     songs = get_simple_songs(                                          |
+[10:46:06] |   26         query,                                                         |
+[10:46:06] |   27         use_ytm_data=downloader.settings["ytm_data"],                  |
+[10:46:06] |   28         playlist_numbering=downloader.settings["playlist_numbering"],  |
+[10:46:06] |                                                                             |
+[10:46:06] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:46:06] | kages\spotdl\utils\search.py:264 in get_simple_songs                        |
+[10:46:06] |                                                                             |
+[10:46:06] |   261             )                                                         |
+[10:46:06] |   262             songs.extend(full_lists)                                  |
+[10:46:06] |   263         elif "open.spotify.com" in request and "playlist" in request: |
+[10:46:06] | > 264             lists.append(Playlist.from_url(request, fetch_songs=False |
+[10:46:06] |   265         elif "open.spotify.com" in request and "album" in request:    |
+[10:46:06] |   266             lists.append(Album.from_url(request, fetch_songs=False))  |
+[10:46:06] |   267         elif "open.spotify.com" in request and "artist" in request:   |
+[10:46:06] |                                                                             |
+[10:46:06] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:46:06] | kages\spotdl\types\song.py:315 in from_url                                  |
+[10:46:06] |                                                                             |
+[10:46:06] |   312         - The SongList object.                                        |
+[10:46:06] |   313         """                                                           |
+[10:46:06] |   314                                                                       |
+[10:46:06] | > 315         metadata, songs = cls.get_metadata(url)                       |
+[10:46:06] |   316         urls = [song.url for song in songs]                           |
+[10:46:06] |   317                                                                       |
+[10:46:06] |   318         if fetch_songs:                                               |
+[10:46:06] |                                                                             |
+[10:46:06] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:46:06] | kages\spotdl\types\playlist.py:48 in get_metadata                           |
+[10:46:06] |                                                                             |
+[10:46:06] |    45                                                                       |
+[10:46:06] |    46         spotify_client = SpotifyClient()                              |
+[10:46:06] |    47                                                                       |
+[10:46:06] | >  48         playlist = spotify_client.playlist(url)                       |
+[10:46:06] |    49         if playlist is None:                                          |
+[10:46:06] |    50             raise PlaylistError("Invalid playlist URL.")              |
+[10:46:06] |    51                                                                       |
+[10:46:06] |                                                                             |
+[10:46:06] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:46:06] | kages\SpotipyFree\Spotify.py:268 in playlist                                |
+[10:46:06] |                                                                             |
+[10:46:06] |   265         playlist = spotapi.PublicPlaylist(playlistId).get_playlist_in |
+[10:46:06] |   266             "playlistV2"                                              |
+[10:46:06] |   267         ]                                                             |
+[10:46:06] | > 268         return SpotifyFormatter.formatPlaylist(playlist)              |
+[10:46:06] |   269                                                                       |
+[10:46:06] |   270     async def playlist_items_async(self, playlistId, *args, **kwargs) |
+[10:46:06] |   271         if self.isUrl(playlistId):                                    |
+[10:46:06] |                                                                             |
+[10:46:06] | C:\Users\Administrator\AppData\Local\Programs\Python\Python313\Lib\site-pac |
+[10:46:06] | kages\SpotipyFree\Formatter.py:139 in formatPlaylist                        |
+[10:46:06] |                                                                             |
+[10:46:06] |   136                                                                       |
+[10:46:06] |   137     @staticmethod                                                     |
+[10:46:06] |   138     def formatPlaylist(playlist):                                     |
+[10:46:06] | > 139         playlist["owner"] = playlist["ownerV2"]["data"]               |
+[10:46:06] |   140         playlist.pop("ownerV2", None)                                 |
+[10:46:06] |   141         playlist["owner"]["display_name"] = playlist["owner"]["name"] |
+[10:46:06] |   142         playlist["external_urls"] = {}                                |
+[10:46:06] +-----------------------------------------------------------------------------+
+[10:46:06] KeyError: 'ownerV2'
+[10:46:35] spotDL error: spotDL download failed. Check URL, internet, spotDL, and FFmpeg.
+[10:46:40] Running: spotdl "https://open.spotify.com/playlist/37i9dQZF1DX1lVhptIYRda?si=RhEt8fpeQ4qDAMi9Dg-dSA" --output "C:/Users/Administrator/Music/English Top Country" --format mp3
+[10:46:57] Processing query:
+[10:46:57] https://open.spotify.com/playlist/37i9dQZF1DX1lVhptIYRda?si=RhEt8fpeQ4qDAMi9Dg-
+[10:46:57] dSA
+[10:47:04] Found 50 songs in Hot Country (Playlist)
+[10:47:53] Downloaded "Tucker Wetmore - Brunette":
+[10:47:53] https://music.youtube.com/watch?v=--msG7as5yA
+[10:47:55] Downloaded "Ella Langley - Bottom Of Your Boots":
+[10:47:55] https://music.youtube.com/watch?v=J9H4PZHmceI
+[10:48:09] Downloaded "Cody Johnson - Shoot The Bull":
+[10:48:09] https://www.youtube.com/watch?v=W-Yoc-jhVM8
+[10:48:26] Downloaded "Marshmello - Another Drink":
+[10:48:26] https://music.youtube.com/watch?v=m2M5dCYEPmw
+[10:48:28] Downloaded "Shaboozey - Born To Die":
+[10:48:28] https://music.youtube.com/watch?v=6V-cA3xqdyc
+[10:48:44] Downloaded "Luke Combs - Be By You":
+[10:48:44] https://www.youtube.com/watch?v=x10Eo-yoLTA
+[10:48:44] Downloaded "Kacey Musgraves - Mexico Honey":
+[10:48:44] https://music.youtube.com/watch?v=GONDSIdib10
+[10:48:55] AudioProviderError: YT-DLP download error -
+[10:48:55] https://music.youtube.com/watch?v=ZuLriKuV2RA
+[10:49:00] Downloaded "Kevin Powers - Move On":
+[10:49:00] https://music.youtube.com/watch?v=hyJr_zC2GLE
+[10:49:16] Downloaded "Max McNown - Done For":
+[10:49:16] https://music.youtube.com/watch?v=l6zycIFUJP0
+[10:49:26] AudioProviderError: YT-DLP download error -
+[10:49:26] https://music.youtube.com/watch?v=guqBECas1Cc
+[10:49:28] Downloaded "Ella Langley - Choosin' Texas":
+[10:49:28] https://music.youtube.com/watch?v=3s1sZbW7Rt8
+[10:49:29] Downloaded "Jordan Davis - Turn This Truck Around":
+[10:49:29] https://music.youtube.com/watch?v=pLsITXqs6IM
+[10:50:04] Downloaded "Lainey Wilson - Phone, Keys, Wallet":
+[10:50:04] https://music.youtube.com/watch?v=khQxvmRwcXY
+[10:50:06] Downloaded "Kameron Marlowe - No Need For Leavin'":
+[10:50:06] https://music.youtube.com/watch?v=1xfEyot7cLk
+[10:50:37] Downloaded "Jason Aldean - Don’t Tell On Me":
+[10:50:37] https://www.youtube.com/watch?v=5pI47ggWbB4
+[10:50:41] Downloaded "Ella Langley - Be Her":
+[10:50:41] https://music.youtube.com/watch?v=A0ttKAXj1xU
+[10:50:43] Downloaded "Taylor Swift - I Knew It, I Knew You - From "Toy Story 5"":
+[10:50:43] https://music.youtube.com/watch?v=SzJXikN_4wA
+[10:51:08] Downloaded "Tucker Wetmore - Sunburn":
+[10:51:08] https://music.youtube.com/watch?v=iL9rHWG7Gzo
+[10:51:16] Downloaded "Marshmello - Where We Go":
+[10:51:16] https://music.youtube.com/watch?v=65BAjKMQ0xc
+[10:51:40] Downloaded "Kane Brown - Woman": https://music.youtube.com/watch?v=cd08zn6uTy8
+[10:51:41] Downloaded "Russell Dickerson - Happen To Me":
+[10:51:41] https://www.youtube.com/watch?v=8JYJJRxMOZs
+[10:51:49] Downloaded "Diplo - Would U Still Love Me (feat. Cameron Whitcomb)":
+[10:51:49] https://www.youtube.com/watch?v=au1lD_XF9ug
+[10:52:12] Downloaded "Shaboozey - Cowgirl": https://music.youtube.com/watch?v=ODMTnFV_a1o
+[10:52:12] Downloaded "STELLA LEFTY - Boston":
+[10:52:12] https://music.youtube.com/watch?v=C2elY5Tctqg
+[10:52:21] Downloaded "Luke Combs - Sleepless in a Hotel Room":
+[10:52:21] https://www.youtube.com/watch?v=qCbFhjLU-aM
+[10:52:39] Downloaded "Mumford & Sons - Here (with Chris Stapleton)":
+[10:52:39] https://www.youtube.com/watch?v=8VNtTWjw_rA
+[10:52:45] Downloaded "Ashley Cooke - baby blues":
+[10:52:45] https://music.youtube.com/watch?v=xvlPN3pGLOk
+[10:52:54] Downloaded "Sam Barber - The More I Hope":
+[10:52:54] https://music.youtube.com/watch?v=_iZp4cY5oWs
+[10:53:13] Downloaded "Dan + Shay - Say So": https://music.youtube.com/watch?v=HnOfCPQTo38
+[10:53:15] Downloaded "Cody Johnson - Take Me Back (Leave Me There)":
+[10:53:15] https://music.youtube.com/watch?v=JOETNdY2l7I
+[10:53:24] Downloaded "Megan Moroney - Medicine":
+[10:53:24] https://music.youtube.com/watch?v=kbmcoz_5PKw
+[10:53:44] Downloaded "Blake Whiten - Bet On That":
+[10:53:44] https://music.youtube.com/watch?v=UNvcr3rkXm8
+[10:53:47] Downloaded "Vincent Mason - Damned If I Do":
+[10:53:47] https://music.youtube.com/watch?v=V18i3bFWf0g
+[10:53:54] Downloaded "Cameron Whitcomb - Kingdom of Fear":
+[10:53:54] https://music.youtube.com/watch?v=elvaKRmP2PU
+[10:54:09] Downloaded "Gavin Adcock - Last One To Know":
+[10:54:09] https://www.youtube.com/watch?v=dQmO2ZGK5nM
+[10:54:16] Downloaded "Wyatt Flores - Runnin' On E":
+[10:54:16] https://music.youtube.com/watch?v=kdJWrF8iQg4
+[10:54:17] Downloaded "Ella Langley - I Can't Love You Anymore":
+[10:54:17] https://music.youtube.com/watch?v=OTBY7wo4LuE
+[10:54:24] Downloaded "Avery Anna - Blood Runs Thicker":
+[10:54:24] https://music.youtube.com/watch?v=BlSnkAXr1Pg
+[10:54:40] Downloaded "Riley Green - Think As You Drunk":
+[10:54:40] https://music.youtube.com/watch?v=G7xAVHkWaro
+[10:54:48] Downloaded "Morgan Wallen - Don't We":
+[10:54:48] https://music.youtube.com/watch?v=tAqRz7PGSvo
+[10:54:49] Downloaded "Charles Wesley Godwin - Better That Way (feat. Luke Combs)":
+[10:54:49] https://music.youtube.com/watch?v=slcUL6xATAc
+[10:55:10] Downloaded "Corey Kent - Empty Words":
+[10:55:10] https://music.youtube.com/watch?v=31UwuvL9T5c
+[10:55:20] Downloaded "Gabriella Rose - Think About Me":
+[10:55:20] https://music.youtube.com/watch?v=UBqu9qS-TEw
+[10:55:21] Downloaded "Koe Wetzel - Hurts Like You":
+[10:55:21] https://music.youtube.com/watch?v=3TPHFXEhCGw
+[10:55:42] Downloaded "Megan Moroney - Traitor (Roles Reversed)":
+[10:55:42] https://music.youtube.com/watch?v=6_kCpdIm1Gk
+[10:55:53] Downloaded "Carly Pearce - If I Don’t Leave I’m Gonna Stay":
+[10:55:53] https://music.youtube.com/watch?v=W0TxgfyBLSk
+[10:55:53] Downloaded "The Red Clay Strays - If I Didn't Know You":
+[10:55:53] https://music.youtube.com/watch?v=9B48kWGRoFI
+[10:56:04] Downloaded "STELLA LEFTY - Something To Lose":
+[10:56:04] https://www.youtube.com/watch?v=Y6qY6LeZLJ8
+[10:57:30] Downloaded "Kacey Musgraves - Dry Spell":
+[10:57:30] https://www.youtube.com/watch?v=20qiJeIIU_A
+[11:14:51] Output folder selected: C:/Users/Administrator/Music/English Top 100 Most Popular Rock Songs
+[11:14:58] Starting spotDL download in background...
+[11:14:58] Running: spotdl "https://open.spotify.com/playlist/7DgPQwzEoUVfQYBiMLER9Z?si=2PrV1tdeTee9BnGn0Ngycw" --output "C:/Users/Administrator/Music/English Top 100 Most Popular Rock Songs" --format mp3
+[11:15:21] Processing query:
+[11:15:21] https://open.spotify.com/playlist/7DgPQwzEoUVfQYBiMLER9Z?si=2PrV1tdeTee9BnGn0Ng
+[11:15:21] ycw
+[11:15:28] Found 100 songs in Top 100 Most Popular Rock Songs (Playlist)
+[11:15:28] Settings saved.
+[11:16:24] Downloaded "mgk - FIX UR FACE (with Fred Durst)":
+[11:16:24] https://music.youtube.com/watch?v=avWpznd8UHE
+[11:16:25] Downloaded "Linkin Park - In the End":
+[11:16:25] https://music.youtube.com/watch?v=BLZWkjBXfN8
+[11:16:31] Downloaded "Linkin Park - Numb": https://music.youtube.com/watch?v=5qZQEq_C3vc
+[11:16:36] Downloaded "Guns N' Roses - November Rain":
+[11:16:36] https://music.youtube.com/watch?v=y6lfK3bH4z8
+[11:17:16] Downloaded "Queen - Bohemian Rhapsody - Remastered 2011":
+[11:17:16] https://music.youtube.com/watch?v=bSnlKl_PoQU
+[11:17:17] Downloaded "Guns N' Roses - Sweet Child O' Mine":
+[11:17:17] https://music.youtube.com/watch?v=oMfMUfgjiLg
+[11:17:22] Downloaded "Nirvana - Smells Like Teen Spirit - Remastered":
+[11:17:22] https://music.youtube.com/watch?v=ljUtuoFt-8c
+[11:17:36] Downloaded "4 Non Blondes - What's Up?":
+[11:17:36] https://www.youtube.com/watch?v=87rhZTumujw
+[11:17:52] Downloaded "Hurricane on Saturn - Back for More":
+[11:17:52] https://music.youtube.com/watch?v=WoPGkzFkp_k
+[11:17:55] Downloaded "Arctic Monkeys - Do I Wanna Know?":
+[11:17:55] https://music.youtube.com/watch?v=pqrUQrAcfo4
+[11:18:09] Downloaded "Evanescence - Bring Me To Life":
+[11:18:09] https://music.youtube.com/watch?v=-eGM0IJc70Y
+[11:18:24] Downloaded "The Cranberries - Zombie - 2025 Remastered":
+[11:18:24] https://www.youtube.com/watch?v=BxrLVldZtmg
+[11:18:28] Downloaded "AC/DC - Thunderstruck":
+[11:18:28] https://music.youtube.com/watch?v=lhg9bYNLvOg
+[11:18:28] Downloaded "The Police - Every Breath You Take":
+[11:18:28] https://music.youtube.com/watch?v=-SaUrDhp034
+[11:18:42] Downloaded "Metallica - Nothing Else Matters - Remastered 2021":
+[11:18:42] https://music.youtube.com/watch?v=pTYIf2pkxzQ
+[11:18:56] Downloaded "Bon Jovi - It's My Life":
+[11:18:56] https://music.youtube.com/watch?v=bY3vXr7fm8k
+[11:19:00] Downloaded "System Of A Down - Chop Suey!":
+[11:19:00] https://music.youtube.com/watch?v=MlcJQYON2Go
+[11:19:02] Downloaded "Audioslave - Like a Stone":
+[11:19:02] https://music.youtube.com/watch?v=Wo7qhT7lBXw
+[11:19:25] AudioProviderError: YT-DLP download error -
+[11:19:25] https://music.youtube.com/watch?v=YBdyc1WDlBQ
+[11:19:29] Downloaded "J. Cole - Bombs in the Ville/Hit the Gas":
+[11:19:29] https://music.youtube.com/watch?v=bgF2qpbsvLY
+[11:19:29] Downloaded "Radiohead - Creep": https://www.youtube.com/watch?v=XFkzRNyygfk
+[11:19:37] Downloaded "R.E.M. - Losing My Religion":
+[11:19:37] https://music.youtube.com/watch?v=YqS7ZovAQFs
+[11:19:59] Downloaded "Europe - The Final Countdown":
+[11:19:59] https://music.youtube.com/watch?v=NNiTxUEnmKI
+[11:20:00] Downloaded "DaBaby - POP DAT THANG":
+[11:20:00] https://www.youtube.com/watch?v=syc4SzrubKY
+[11:20:01] AudioProviderError: YT-DLP download error -
+[11:20:01] https://music.youtube.com/watch?v=JnRw8bXVbPI
+[11:20:04] Downloaded "Red Hot Chili Peppers - Californication - 2014 Remaster":
+[11:20:04] https://music.youtube.com/watch?v=A__cH65WRvE
+[11:20:52] Downloaded "Imagine Dragons - Demons":
+[11:20:52] https://music.youtube.com/watch?v=y4FiCl-tUJc
+[11:20:54] Downloaded "Hoobastank - The Reason":
+[11:20:54] https://music.youtube.com/watch?v=qQ0zxuWFxrY
+[11:20:54] Downloaded "No Doubt - Don't Speak":
+[11:20:54] https://music.youtube.com/watch?v=Q7uiJcxIsK4
+[11:21:20] Downloaded "Ella Mai - 100": https://www.youtube.com/watch?v=6YchHMTuZCg
+[11:21:31] Downloaded "TOTO - Africa": https://music.youtube.com/watch?v=QAo_Ycocl1E
+[11:21:37] Downloaded "AC/DC - Back In Black":
+[11:21:37] https://music.youtube.com/watch?v=9vWNauaZAgg
+[11:21:37] Downloaded "Scorpions - Wind Of Change":
+[11:21:37] https://music.youtube.com/watch?v=Ukh1zoiV304
+[11:21:56] Downloaded "Survivor - Eye of the Tiger":
+[11:21:56] https://music.youtube.com/watch?v=067r16_aGr4
+[11:22:02] Downloaded "Hurricane on Saturn - Monsters":
+[11:22:02] https://music.youtube.com/watch?v=IR92vMkHSlw
+[11:22:08] Downloaded "System Of A Down - Toxicity":
+[11:22:08] https://music.youtube.com/watch?v=mUEsqQpact0
+[11:22:17] Downloaded "Disturbed - The Sound of Silence":
+[11:22:17] https://music.youtube.com/watch?v=_gRsZqSNvKU
+[11:22:30] Downloaded "Bon Jovi - Always": https://music.youtube.com/watch?v=5Ot4n64Jpbw
+[11:22:40] Downloaded "KISS - I Was Made For Lovin' You":
+[11:22:40] https://music.youtube.com/watch?v=12fJAnaif34
+[11:22:49] Downloaded "3 Doors Down - Here Without You":
+[11:22:49] https://music.youtube.com/watch?v=84jK2Rzso7M
+[11:23:20] Downloaded "Evanescence - My Immortal":
+[11:23:20] https://www.youtube.com/watch?v=ANbyXGc0z4U
+[11:23:39] Downloaded "Bryan Adams - (Everything I Do) I Do It For You":
+[11:23:39] https://www.youtube.com/watch?v=Y0pdQU87dc8
+[11:23:46] AudioProviderError: YT-DLP download error -
+[11:23:46] https://www.youtube.com/watch?v=IgxaYVdSf-0
+[11:23:51] Downloaded "Hurricane on Saturn - Rescue Light":
+[11:23:51] https://music.youtube.com/watch?v=oQS37LSawcc
+[11:24:13] Downloaded "Roxette - It Must Have Been Love - From the Film "Pretty Woman"":
+[11:24:13] https://music.youtube.com/watch?v=lnl9U-hHp1I
+[11:24:19] Downloaded "The Outfield - Your Love":
+[11:24:19] https://www.youtube.com/watch?v=Z0OXRP-B200
+[11:24:29] Downloaded "Green Day - Holiday / Boulevard of Broken Dreams":
+[11:24:29] https://music.youtube.com/watch?v=J0xe5DcnYSA
+[11:24:49] Downloaded "Guns N' Roses - Paradise City":
+[11:24:49] https://music.youtube.com/watch?v=T0ZmErXkbxE
+[11:24:53] Downloaded "Extreme - More Than Words":
+[11:24:53] https://music.youtube.com/watch?v=J1xXu-18Zb0
+[11:25:09] Downloaded "Guns N' Roses - Don't Cry (Original)":
+[11:25:09] https://music.youtube.com/watch?v=G-oRhCHID_4
+[11:25:36] Downloaded "Red Hot Chili Peppers - Otherside - 2014 Remaster":
+[11:25:36] https://www.youtube.com/watch?v=HK1XaLG6McE
+[11:25:42] Downloaded "KALEO - Way down We Go":
+[11:25:42] https://music.youtube.com/watch?v=v96wkt38EU8
+[11:26:11] Downloaded "Hurricane on Saturn - In Ash":
+[11:26:11] https://music.youtube.com/watch?v=wM3RHSicy34
+[11:26:14] Downloaded "Guns N' Roses - Patience":
+[11:26:14] https://www.youtube.com/watch?v=ErvgV4P6Fzc
+[11:26:19] Downloaded "The White Stripes - Seven Nation Army":
+[11:26:19] https://music.youtube.com/watch?v=D_QLxj8jCF0
+[11:26:25] Downloaded "Eagles - Hotel California - 2013 Remaster":
+[11:26:25] https://www.youtube.com/watch?v=dLl4PZtxia8
+[11:26:42] Downloaded "Linkin Park - What I've Done":
+[11:26:42] https://music.youtube.com/watch?v=eXRWHzV72sU
+[11:26:48] Downloaded "Metallica - Enter Sandman - Remastered 2021":
+[11:26:48] https://music.youtube.com/watch?v=CHIWNDAwTqQ
+[11:26:53] Downloaded "The Goo Goo Dolls - Iris":
+[11:26:53] https://music.youtube.com/watch?v=Dy_eP-mqWow
+[11:26:57] Downloaded "Richard Marx - Right Here Waiting":
+[11:26:57] https://music.youtube.com/watch?v=lyGQD1cH4xI
+[11:27:18] Downloaded "The Calling - Wherever You Will Go":
+[11:27:18] https://music.youtube.com/watch?v=iGbPR36zGx4
+[11:27:21] Downloaded "Aerosmith - I Don't Want To Miss A Thing - From "Armageddon"
+[11:27:21] Soundtrack": https://music.youtube.com/watch?v=GLFp_C0Zi3M
+[11:27:27] Downloaded "Aerosmith - Crazy": https://music.youtube.com/watch?v=bMG0hU9GYiY
+[11:27:47] AudioProviderError: YT-DLP download error -
+[11:27:47] https://music.youtube.com/watch?v=ZEMBDKMtHqM
+[11:27:51] Downloaded "Hurricane on Saturn - Pollute the Mainstream":
+[11:27:51] https://music.youtube.com/watch?v=XZA-eFrSizc
+[11:28:00] Downloaded "Rammstein - Du hast": https://music.youtube.com/watch?v=kiw_VxQ2oXo
+[11:28:20] Downloaded "Queen - Another One Bites The Dust - Remastered 2011":
+[11:28:20] https://music.youtube.com/watch?v=bdf_ll68Z8o
+[11:28:25] Downloaded "Starship - Nothing's Gonna Stop Us Now":
+[11:28:25] https://music.youtube.com/watch?v=SZ_I0KZvezw
+[11:28:33] Downloaded "Linkin Park - New Divide":
+[11:28:33] https://music.youtube.com/watch?v=8ZBnwBVjwOk
+[11:28:51] Downloaded "AC/DC - Highway to Hell":
+[11:28:51] https://music.youtube.com/watch?v=ikFFVfObwss
+[11:28:55] Downloaded "Avril Lavigne - Girlfriend":
+[11:28:55] https://www.youtube.com/watch?v=Bg59q4puhmg
+[11:28:59] Downloaded "Guns N' Roses - Welcome To The Jungle":
+[11:28:59] https://music.youtube.com/watch?v=0CNPR2qNzxk
+[11:29:13] Downloaded "Phil Collins - Another Day in Paradise - 2016 Remaster":
+[11:29:13] https://music.youtube.com/watch?v=qkDVozHVeM8
+[11:29:19] Downloaded "Queen - We Will Rock You - Remastered 2011":
+[11:29:19] https://music.youtube.com/watch?v=tsTH9TpxU_Y
+[11:29:26] Downloaded "Hurricane on Saturn - When War Comes":
+[11:29:26] https://music.youtube.com/watch?v=HKHQhH6bVAk
+[11:29:34] Downloaded "Green Day - 21 Guns": https://music.youtube.com/watch?v=U0XcqF7rqHk
+[11:29:43] Downloaded "Kings of Leon - Sex on Fire":
+[11:29:43] https://music.youtube.com/watch?v=EOjm4SEDMu8
+[11:29:50] Downloaded "The Killers - Mr. Brightside":
+[11:29:50] https://music.youtube.com/watch?v=m2zUrruKjDQ
+[11:29:57] Downloaded "The Rolling Stones - Paint It, Black":
+[11:29:57] https://music.youtube.com/watch?v=170sceOWWXc
+[11:30:06] Downloaded "Foo Fighters - The Pretender":
+[11:30:06] https://music.youtube.com/watch?v=BMMGwtklEeE
+[11:30:13] Downloaded "Red Hot Chili Peppers - Scar Tissue - 2014 Remaster":
+[11:30:13] https://music.youtube.com/watch?v=tpYdGgzCW-M
+[11:30:26] Downloaded "Linkin Park - Faint": https://music.youtube.com/watch?v=2mXNRsyTitA
+[11:30:44] Downloaded "Hurricane on Saturn - Solo Sangue":
+[11:30:44] https://music.youtube.com/watch?v=qkRS_RaVsd4
+[11:31:01] Downloaded "Bad Wolves - Zombie": https://music.youtube.com/watch?v=qG6_d9tpR84
+[11:31:08] AudioProviderError: YT-DLP download error -
+[11:31:08] https://www.youtube.com/watch?v=RvnkAtWcKYg
+[11:31:19] Downloaded "Foreigner - I Want to Know What Love Is":
+[11:31:19] https://music.youtube.com/watch?v=QM3gB1n0Jhs
+[11:31:43] Downloaded "The Beatles - Don't Let Me Down - Remastered 2009":
+[11:31:43] https://music.youtube.com/watch?v=EyHKuyGsu4U
+[11:31:45] Downloaded "Dire Straits - Sultans Of Swing":
+[11:31:45] https://music.youtube.com/watch?v=WUDmoZk-HRw
+[11:31:53] Downloaded "3 Doors Down - Kryptonite":
+[11:31:53] https://music.youtube.com/watch?v=gJBPAFFr670
+[11:32:17] Downloaded "Smash Mouth - All Star":
+[11:32:17] https://music.youtube.com/watch?v=8ay_BkRuv-o
+[11:32:27] Downloaded "Red Hot Chili Peppers - Dark Necessities":
+[11:32:27] https://music.youtube.com/watch?v=ZICUilv4KF0
+[11:32:44] Downloaded "The Cranberries - Linger - Remastered 2026":
+[11:32:44] https://www.youtube.com/watch?v=cFbnefNNy_Q
+[11:32:49] Downloaded "Rod Stewart - Have You Ever Seen The Rain":
+[11:32:49] https://music.youtube.com/watch?v=OepyePTyP30
+[11:32:51] Downloaded "Skillet - Monster": https://www.youtube.com/watch?v=1mjlM_RnsVE
+[11:32:58] Downloaded "Hurricane on Saturn - Noizbleed":
+[11:32:58] https://music.youtube.com/watch?v=oH_mwjbfRWI
+[11:33:28] Downloaded "Billy Idol - Eyes Without A Face":
+[11:33:28] https://music.youtube.com/watch?v=e7U1YZNgwnY
+[11:33:51] Downloaded "blink-182 - I Miss You":
+[11:33:51] https://www.youtube.com/watch?v=s1tAYmMjLdY
+[11:33:54] Downloaded "Air Supply - Making Love Out of Nothing at All":
+[11:33:54] https://www.youtube.com/watch?v=EA0sk1pykbk
+[11:34:01] Downloaded "Heart - Alone - Remastered 2000":
+[11:34:01] https://music.youtube.com/watch?v=bzLlCQQegL0
+[11:34:40] Downloaded "t.A.T.u. - All The Things She Said - Radio Version":
+[11:34:40] https://www.youtube.com/watch?v=8mGBaXPlri8
+[11:34:42] spotDL download completed.
+[12:47:17] Input folder selected: C:/Users/Administrator/Music/English Top Country
+[12:47:30] Output folder selected: C:/Users/Administrator/Music/English Top Country/New folder
+[12:47:44] Metadata mode selected: Split by custom separator
+[12:59:19] Theme changed to Light.
+[12:59:40] Input folder selected: C:/Users/Administrator/Music/English Top Country
+[12:59:47] Output folder selected: C:/Users/Administrator/Music/English Top Country/New folder
+[12:59:53] Metadata mode selected: Split by custom separator
+[13:00:01] Metadata preview generated: 48 change(s).
+[13:01:08] Metadata preview generated: 48 change(s).
+[13:01:12] Metadata preview generated: 48 change(s).
+[13:05:58] Theme changed to Light.
+[13:05:59] Settings saved.
+[13:06:12] Input folder selected: C:/Users/Administrator/Music/English Top Country
+[13:06:17] Output folder selected: C:/Users/Administrator/Music/English Top Country/New folder
+[13:06:30] Metadata mode selected: Split by custom separator
+[13:06:39] Metadata mode selected: Copy filename to metadata
+[13:06:39] Metadata mode selected: Copy metadata field to another field
+[13:06:39] Metadata mode selected: Clear selected field
+[13:06:56] Metadata mode selected: Clear selected field
+[13:07:00] Metadata preview generated: 48 change(s).
+[13:07:22] Ashley Cooke - baby blues.mp3 | Title: 'baby blues' -> ''
+[13:07:22] Avery Anna - Blood Runs Thicker.mp3 | Title: 'Blood Runs Thicker' -> ''
+[13:07:22] Blake Whiten - Bet On That.mp3 | Title: 'Bet On That' -> ''
+[13:07:22] Cameron Whitcomb - Kingdom of Fear.mp3 | Title: 'Kingdom of Fear' -> ''
+[13:07:22] Carly Pearce, Riley Green - If I Don’t Leave I’m Gonna Stay.mp3 | Title: 'If I Don’t Leave I’m Gonna Stay' -> ''
+[13:07:22] Charles Wesley Godwin, Luke Combs - Better That Way (feat. Luke Combs).mp3 | Title: 'Better That Way (feat. Luke Combs)' -> ''
+[13:07:22] Cody Johnson - Take Me Back (Leave Me There).mp3 | Title: 'Take Me Back (Leave Me There)' -> ''
+[13:07:22] Cody Johnson, Luke Combs - Shoot The Bull.mp3 | Title: 'Shoot The Bull' -> ''
+[13:07:22] Corey Kent - Empty Words.mp3 | Title: 'Empty Words' -> ''
+[13:07:22] Dan + Shay - Say So.mp3 | Title: 'Say So' -> ''
+[13:07:22] Diplo, Cameron Whitcomb - Would U Still Love Me (feat. Cameron Whitcomb).mp3 | Title: 'Would U Still Love Me (feat. Cameron Whitcomb)' -> ''
+[13:07:22] Ella Langley - Be Her.mp3 | Title: 'Be Her' -> ''
+[13:07:22] Ella Langley - Bottom Of Your Boots.mp3 | Title: 'Bottom Of Your Boots' -> ''
+[13:07:22] Ella Langley - Choosin' Texas.mp3 | Title: 'Choosin' Texas' -> ''
+[13:07:22] Ella Langley, Morgan Wallen - I Can't Love You Anymore.mp3 | Title: 'I Can't Love You Anymore' -> ''
+[13:07:22] Gabriella Rose, Cameron Whitcomb - Think About Me.mp3 | Title: 'Think About Me' -> ''
+[13:07:22] Gavin Adcock - Last One To Know.mp3 | Title: 'Last One To Know' -> ''
+[13:07:22] Jason Aldean - Don’t Tell On Me.mp3 | Title: 'Don’t Tell On Me' -> ''
+[13:07:22] Jordan Davis - Turn This Truck Around.mp3 | Title: 'Turn This Truck Around' -> ''
+[13:07:22] Kacey Musgraves - Dry Spell.mp3 | Title: 'Dry Spell' -> ''
+[13:07:22] Kacey Musgraves - Mexico Honey.mp3 | Title: 'Mexico Honey' -> ''
+[13:07:22] Kameron Marlowe - No Need For Leavin'.mp3 | Title: 'No Need For Leavin'' -> ''
+[13:07:22] Kane Brown - Woman.mp3 | Title: 'Woman' -> ''
+[13:07:22] Kevin Powers, Shaboozey - Move On.mp3 | Title: 'Move On' -> ''
+[13:07:22] Koe Wetzel - Hurts Like You.mp3 | Title: 'Hurts Like You' -> ''
+[13:07:22] Lainey Wilson, John Mayer - Phone, Keys, Wallet.mp3 | Title: 'Phone, Keys, Wallet' -> ''
+[13:07:22] Luke Combs - Be By You.mp3 | Title: 'Be By You' -> ''
+[13:07:22] Luke Combs - Sleepless in a Hotel Room.mp3 | Title: 'Sleepless in a Hotel Room' -> ''
+[13:07:22] Marshmello, Kelsea Ballerini - Another Drink.mp3 | Title: 'Another Drink' -> ''
+[13:07:22] Marshmello, Thomas Rhett - Where We Go.mp3 | Title: 'Where We Go' -> ''
+[13:07:22] Max McNown - Done For.mp3 | Title: 'Done For' -> ''
+[13:07:22] Megan Moroney - Medicine.mp3 | Title: 'Medicine' -> ''
+[13:07:22] Megan Moroney - Traitor (Roles Reversed).mp3 | Title: 'Traitor (Roles Reversed)' -> ''
+[13:07:22] Morgan Wallen - Don't We.mp3 | Title: 'Don't We' -> ''
+[13:07:22] Mumford & Sons, Chris Stapleton - Here (with Chris Stapleton).mp3 | Title: 'Here (with Chris Stapleton)' -> ''
+[13:07:22] Riley Green - Think As You Drunk.mp3 | Title: 'Think As You Drunk' -> ''
+[13:07:22] Russell Dickerson - Happen To Me.mp3 | Title: 'Happen To Me' -> ''
+[13:07:22] Sam Barber - The More I Hope.mp3 | Title: 'The More I Hope' -> ''
+[13:07:22] Shaboozey - Born To Die.mp3 | Title: 'Born To Die' -> ''
+[13:07:22] Shaboozey - Cowgirl.mp3 | Title: 'Cowgirl' -> ''
+[13:07:22] STELLA LEFTY - Boston.mp3 | Title: 'Boston' -> ''
+[13:07:22] STELLA LEFTY, Vincent Mason - Something To Lose.mp3 | Title: 'Something To Lose' -> ''
+[13:07:22] Taylor Swift - I Knew It, I Knew You - From 'Toy Story 5'.mp3 | Title: 'I Knew It, I Knew You - From "Toy Story 5"' -> ''
+[13:07:22] The Red Clay Strays - If I Didn't Know You.mp3 | Title: 'If I Didn't Know You' -> ''
+[13:07:22] Tucker Wetmore - Brunette.mp3 | Title: 'Brunette' -> ''
+[13:07:22] Tucker Wetmore - Sunburn.mp3 | Title: 'Sunburn' -> ''
+[13:07:22] Vincent Mason - Damned If I Do.mp3 | Title: 'Damned If I Do' -> ''
+[13:07:22] Wyatt Flores - Runnin' On E.mp3 | Title: 'Runnin' On E' -> ''
+[13:07:25] Metadata process completed: 48 change(s).
